@@ -1,16 +1,16 @@
 # SMIT — Artificial Intelligence & Data Science
 
-\<div align="center">
+<div align="center">
 
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Python+Programming;Data+Science+Fundamentals;Building+Strong+Programming+Foundations](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=00F0FF\&center=true\&vCenter=true\&width=650\&lines=Python+Programming;Data+Science+Fundamentals;Building+Strong+Programming+Foundations)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Python+Programming;Data+Science+Fundamentals;Building+Strong+Programming+Foundations" alt="Typing SVG" />
 
-&#x20; \<br/>
+  <br/>
 
+  ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+  ![Learning](https://img.shields.io/badge/Learning-Active-brightgreen?style=for-the-badge)
 
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -18,20 +18,20 @@
 
 This repository documents my learning journey in **Artificial Intelligence & Data Science at Saylani Mass IT Training (SMIT)**.
 
-It contains practical Python implementations, Jupyter notebooks, programming exercises, and concept-based work developed while strengthening my programming fundamentals and problem-solving abilities.
+It contains practical Python implementations, Jupyter notebooks, programming exercises, and concept-based projects developed while strengthening my programming fundamentals and problem-solving abilities.
 
-My approach is focused on understanding concepts, writing clean code, and learning through practical implementation.
+My approach focuses on understanding concepts, writing clean code, and learning through practical implementation.
 
 ## Student Profile
 
-| Detail                  | Information                            |
-| ----------------------- | -------------------------------------- |
-| Name                    | Muhammad Bashar (Muhammad Noman)       |
-| Roll Number             | `900173`                               |
-| Program                 | Artificial Intelligence & Data Science |
-| Campus                  | Paposh Campus                          |
-| Primary Language        | Python                                 |
-| Development Environment | VS Code & Jupyter Notebook             |
+| Detail | Information |
+|---|---|
+| Name | Muhammad Bashar (Muhammad Noman) |
+| Roll Number | `900173` |
+| Program | Artificial Intelligence & Data Science |
+| Campus | Paposh Campus |
+| Primary Language | Python |
+| Development Environment | VS Code & Jupyter Notebook |
 
 ---
 
@@ -94,11 +94,16 @@ My approach is focused on understanding concepts, writing clean code, and learni
 
 ## Technology Stack
 
-\<div align="left">
+<div align="left">
 
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Git-E44D27?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-E44D27?style=for-the-badge\&logo=git\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-E44D27?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 
-\</div>
+</div>
 
 ---
 
@@ -118,7 +123,7 @@ SMIT-AI-Data-Science/
 └── README.md
 ```
 
-*The actual notebooks are maintained in the repository root and organized by their respective topics.*
+*Note: The repository structure above represents the planned organization of learning topics. Notebooks are currently maintained in the repository root.*
 
 ---
 
@@ -128,14 +133,14 @@ SMIT-AI-Data-Science/
 - Practice through real coding exercises.
 - Write readable and maintainable Python code.
 - Strengthen logical and analytical thinking.
-- Build a foundation for advanced AI and Data Science concepts.
+- Build a strong foundation for advanced AI and Data Science concepts.
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Learning. Building. Improving.
 
 **One concept at a time.**
 
-\</div>
+</div>
